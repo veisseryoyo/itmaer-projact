@@ -1,4 +1,4 @@
-# Anti-Virus Project — Programmers Academy (Itamar)
+# Anti-Virus Project — Programmers Academy (Itamar) and foxy 
 
 Defensive security toolkit for detecting and responding to simple Python-based malware
 (keyloggers, input hooks, hidden consoles, suspicious persistence, and data exfiltration).
